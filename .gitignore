@@ -1,36 +1,10 @@
-# Python bytecode
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Virtual environments and local configuration
-.venv/
-venv/
-env/
+node_modules/
+dist/
+.cloudflare/
 .env
 .env.*
 !.env.example
-
-# Test and tool caches
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.coverage
-coverage.xml
-htmlcov/
-
-# Packaging
-build/
-dist/
-*.egg-info/
-
-# Streamlit secrets
-.streamlit/secrets.toml
-
-# Generated downloads
 *.pdf
-
-# OS and editors
 .DS_Store
 .idea/
 .vscode/

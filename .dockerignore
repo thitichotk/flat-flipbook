@@ -1,9 +1,0 @@
-.git
-.github
-.venv
-__pycache__
-.pytest_cache
-tests
-*.py[cod]
-*.pdf
-.DS_Store

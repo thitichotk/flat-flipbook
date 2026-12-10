@@ -1,4 +1,0 @@
-streamlit==1.56.0
-requests>=2.31
-Pillow>=10
-reportlab>=4
